@@ -1,4 +1,4 @@
 {
-  "payload": "{\"format\":1,\"serial\":1,\"games\":[{\"id\":\"jogo-2048\",\"version\":\"1.0.0\",\"contract\":1,\"url\":\"https://github.com/mica-eu/bumbigames-jogos/releases/download/jogo-2048-v1.0.0/jogo-2048-1.0.0.zip\",\"size\":377095,\"sha256\":\"86f8ed8329b9d6d1cdd26b9dbf0a9af140b57eb1af2a886e574eee11869cff50\"}]}",
-  "signature": "MEYCIQDvpvJQqrINObrUXdDslQ90Naz7nGpr8c/R/Wz0/zwDRQIhAKOyn9xT8G+62d/eFZFu/xLWJJR9loKseTwcniIJ7ns/"
+  "payload": "{\"format\":1,\"serial\":2,\"games\":[{\"id\":\"jogo-2048\",\"version\":\"1.0.0\",\"contract\":1,\"url\":\"https://github.com/mica-eu/bumbigames-jogos/releases/download/jogo-2048-v1.0.0/jogo-2048-1.0.0.zip\",\"size\":377095,\"sha256\":\"86f8ed8329b9d6d1cdd26b9dbf0a9af140b57eb1af2a886e574eee11869cff50\"},{\"id\":\"sudoku\",\"version\":\"1.0.0\",\"contract\":1,\"url\":\"https://github.com/mica-eu/bumbigames-jogos/releases/download/sudoku-v1.0.0/sudoku-1.0.0.zip\",\"size\":718778,\"sha256\":\"fec3dfb5fb052c2e396c21684aadca00de223d813a37cd02d43e9c5e7d07e12a\"}]}",
+  "signature": "MEUCIFKFQvemmOTJGyE2CRGj9FBNPvEjAYqnIl6GYz9CSMlyAiEAk/V0GMN3pqAbtacfiVFZ27BSdBB97/Y5xbKr9el7zdw="
 }
